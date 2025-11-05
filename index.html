@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACI MINI RESTOO</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body class="min-h-screen bg-gradient-to-br from-pink-100 via-purple-100 to-blue-100">
+
+  <!-- Title -->
+  <h1 class="text-center text-4xl font-extrabold py-8 text-purple-700 drop-shadow">
+    ACI MINI RESTOO 🍽️
+  </h1>
+
+  <!-- Form Box -->
+  <div class="max-w-3xl mx-auto bg-white/80 backdrop-blur p-6 rounded-2xl shadow-xl border border-white/50">
+    <h2 class="text-2xl font-semibold mb-4 text-purple-700">Tambah Menu</h2>
+
+    <form id="menuForm" class="space-y-3">
+
+      <!-- NAMA -->
+      <input id="nama" type="text" placeholder="Nama Menu"
+        class="w-full p-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-purple-400" />
+
+      <!-- HARGA -->
+      <input id="harga" type="number" placeholder="Harga (Rp.)"
+        class="w-full p-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-purple-400" />
+
+      <!-- DESKRIPSI -->
+      <input id="deskripsi" type="text" placeholder="Deskripsi"
+        class="w-full p-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-purple-400" />
+
+      <!-- FOTO URL -->
+      <input id="foto" type="text" placeholder="Foto URL"
+        class="w-full p-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-purple-400" />
+
+      <!-- BUTTON -->
+      <button type="submit"
+        class="bg-purple-600 hover:bg-purple-700 text-white w-full p-3 rounded-xl font-bold mt-3 shadow-lg">
+        Simpan Menu ✅
+      </button>
+    </form>
+  </div>
+
+  <!-- List Menu -->
+  <div class="max-w-5xl mx-auto mt-10">
+    <h2 class="text-2xl font-bold mb-6 text-purple-700">Daftar Menu</h2>
+    <div id="menuList" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
